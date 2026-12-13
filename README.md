@@ -316,3 +316,9 @@ This repository and all associated intellectual property contain embedded digita
 · Chat GPT as validation and verification system
 
 All rights reserved. Unauthorized duplication, distribution, or commercial use prohibited without explicit permission from the copyright holder.
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `The Minoan Digital Reincarnation: The LABYRINTH NETWORK`
